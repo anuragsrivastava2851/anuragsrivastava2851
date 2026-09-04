@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=200&section=header&text=Anurag%20Srivastava&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Machine%20Learning%20%26%20AI&descAlignY=55&descSize=18&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&duration=2500&pause=800&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=50&lines=Anurag+Srivastava" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=2500&pause=600&color=64748B&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=40&lines=Machine+Learning+Engineer;AI+%2F+LLM+Engineering;Full-Stack+Developer" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=anuragsrivastava2851&label=Profile%20Views&color=1e3a8a&style=flat-square" alt="Profile Views" />
 <img src="https://img.shields.io/badge/Status-Open%20to%20Work-1e3a8a?style=flat-square" alt="Status" />
@@ -72,9 +76,17 @@ Spam classifier reaching 96.9% accuracy and 87.2% F1-score. Text preprocessing w
 
 <br>
 
-## GitHub Stats
+## GitHub Activity
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br><br>
 
 <img height="165em" src="https://github-readme-stats-salesp07.vercel.app/api?username=anuragsrivastava2851&show_icons=true&theme=default&hide_border=true&bg_color=0d1117&title_color=1e3a8a&icon_color=1e3a8a&text_color=c9d1d9" />
 <img height="165em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=anuragsrivastava2851&layout=compact&hide_border=true&bg_color=0d1117&title_color=1e3a8a&text_color=c9d1d9" />
@@ -82,6 +94,10 @@ Spam classifier reaching 96.9% accuracy and 87.2% F1-score. Text preprocessing w
 <br>
 
 <img src="https://streak-stats.demolab.com?user=anuragsrivastava2851&hide_border=true&background=0d1117&ring=1e3a8a&fire=1e3a8a&currStreakLabel=1e3a8a" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragsrivastava2851&theme=minimal&bg_color=0d1117&color=1e3a8a&line=1e3a8a&point=64748b&area=true&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
@@ -109,4 +125,4 @@ Spam classifier reaching 96.9% accuracy and 87.2% F1-score. Text preprocessing w
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=120&section=footer&animation=fadeIn"/>
