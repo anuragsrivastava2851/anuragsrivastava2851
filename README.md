@@ -1,140 +1,160 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:8B5CF6&height=180&section=header"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=ANURAG+%7C+ML+%2B+FULL-STACK+ENGINEER" alt="title"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=8B5CF6&center=true&vCenter=true&width=500&lines=LLM+Post-Training+Intern" alt="subtitle"/>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
-![Status](https://img.shields.io/badge/STATUS-Open%20for%20Internships-22C55E?style=for-the-badge)
-[![Mail](https://img.shields.io/badge/MAIL-YOUR_EMAIL-1f6feb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=40&duration=1000&pause=500&color=20F5FF&center=true&vCenter=true&multiline=false&repeat=false&width=1000&height=70&lines=%E2%9C%A8+ANURAG+SRIVASTAVA+%7C+AI+%26+DATA+SCIENCE" alt="Typing SVG" />
 </div>
 
----
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=1000&pause=100&color=F7931E&center=true&vCenter=true&multiline=false&width=900&height=50&lines=Python+%2B+ML+Developer;+LLM+%26+Generative+AI+Enthusiast;+Building+AI-Powered+Tools" alt="Typing SVG" />
+</div>
 
-## 👋 About Anurag
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=anuragsrivastava2851&label=PROFILE%20VIEWS%20%E2%9C%85&color=6366f1&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/Status-Open%20for%20Opportunities-FF4500?style=for-the-badge&logo=react&logoColor=white" alt="Status" />
+<img src="https://img.shields.io/badge/Mail-anuragsrivastava2851@gmail.com-28A745?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail" />
+</div>
 
-<img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=header&text=Welcome%20to%20my%20profile!&fontSize=35&fontColor=fff&animation=twinkling"/>
+</div>
 
-I'm a highly motivated **B.Tech (Computer Science, Data Science)** undergraduate, specializing in **LLM post-training** and building practical, full-stack systems around it.
+## 👋 About Me
 
-- 🎓 **Education:** B.Tech, Computer Science & Engineering (Data Science), ITM Gwalior (2023 – 2027)
-- 🎯 **Key Focus:** LLM post-training (RLHF/SFT), full-stack development (Flask/React), applied data analytics
-- 🚀 **Currently:** LLM Post-Training Intern @ Ethara AI · Open-source contributor, GSSoC '25
+- 🎓 B.Tech, Computer Science (Data Science) — ITM, Gwalior (M.P.) (2023 – Present)
+- 🤖 Practical experience in **Python development, Machine Learning, and Generative AI**
+- 🧠 Worked on **LLM post-training** — model alignment, response evaluation, and RLHF concepts during an internship at Ethara AI
+- 🛠️ Skilled at building AI-powered tools, NLP systems, and predictive models end to end
+- 🚀 Eager to apply Python and ML skills to real-world AI engineering challenges
 
-<br clear="right"/>
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
 
----
+## 💼 Experience
 
-## 🧰 The Stack
+* **LLM Post-Training Intern, Ethara AI** (May 2026 – Jul 2026, Remote): Contributed to post-training workflows for LLMs — prompt evaluation, response annotation, and data curation to improve alignment and reduce undesired behaviors.
+* **Python Full Stack Developer Virtual Intern, EduSkills** (2024, Remote): Built automation scripts and reusable modules, applying clean coding practices and Git version control.
 
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
+
+## 🧰 Tech Stack
+
+<div align="center">
 <table>
 <tr>
-<td valign="top" width="50%">
+<td width="50%">
 
-**Data Science & ML**
+### 🐍 Data Science & ML
+<p>
+<img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,tensorflow" alt="Data Science Skills" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,r" />
-
-**Focus:** NLP, LLM fine-tuning (RLHF/SFT), predictive modeling.
-
-**Full-Stack Development**
-
-<img src="https://skillicons.dev/icons?i=flask,html,css,js,react,nodejs" />
-
-**API/Tools:** RESTful APIs, Git, VSCode, Postman.
+### 💻 Backend & Languages
+<p>
+<img src="https://skillicons.dev/icons?i=flask,django,java,js,cpp,html" alt="Backend Skills" />
+</p>
 
 </td>
-<td valign="top" width="50%">
+<td width="50%">
 
-**Core Engineering**
+### ⚙️ Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,powerbi" alt="Tooling Skills" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=cpp,vscode,github,linux" />
-
-**DSA:** Problem solving in C++/Python.
-
-**Data & Cloud**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,gcp" />
-
-**Analytics:** Power BI, SQL, DAX.
+### 🗄️ Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" alt="Database Skills" />
+</p>
 
 </td>
 </tr>
 </table>
-
----
-
-## 💼 Project & Experience Portfolio
-
-**Key Experience**
-- **LLM Post-Training Intern, Ethara AI** (May – Jul 2026): Worked on RLHF and SFT pipelines for post-training LLMs.
-
-**Flagship Projects**
-- **SmartShelf** — Full-stack productivity app (Flask · PostgreSQL · React)
-- **Cerebra** — AI Study Buddy powered by the Claude API (React)
-- **SpamShield** — NLP spam classifier, 97%+ accuracy, dark-theme UI with an interactive React sample tester (Streamlit)
-- **MR-DBMS** — Mobile Recharge DBMS with full schema, stored procedures & triggers (MySQL)
-- **Global Tech Layoffs Tracker** — Multi-page Power BI dashboard with detailed DAX measures
-
----
-
-## 📊 GitHub Performance & Metrics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="97%"/>
-
 </div>
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
 
-## 🎓 Certifications
+## 💡 Featured Projects
 
-<details>
-<summary>🌟 View verified credentials & badges 🌟</summary>
+* **SmartShelf – AI-Powered Student Productivity Platform** (React, Flask, PostgreSQL): Full-stack app for notes, links, PDFs, and assignments with JWT auth, a SQLAlchemy ORM schema, AI-powered note summarization and quiz generation via LLM APIs, and analytics dashboards built with Recharts.
+* **Customer Churn Prediction System** (Python, Scikit-learn, Pandas): ML model predicting customer churn from usage and behavioral data — feature engineering and EDA in Pandas/NumPy, with Logistic Regression and Random Forest models tuned for precision and recall.
+* **SMS & Email Spam Classification System** (NLP, NLTK, Scikit-learn): Spam classifier reaching 96.9% accuracy and 87.2% F1-score, using regex cleaning, stopword removal, stemming, TF-IDF vectorization, and a Multinomial Naive Bayes model deployed via Joblib.
 
-<br/>
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
 
-**AI/ML & Development**
+## 📜 Certifications
 
-| Certification | Issuer | Status |
-|---|---|---|
-| Your Certification Name | Issuer Name | ✅ Verified |
-| Your Certification Name | Issuer Name | ✅ Verified |
+<details open>
+<summary><b>🌟 View my certifications 🌟</b></summary>
+<br>
 
-**Cloud & Data**
-
-| Certification | Issuer | Status |
-|---|---|---|
-| Your Certification Name | Issuer Name | ✅ Verified |
+| Certification | Issuer |
+| :--- | :---: |
+| **Programming in Python** | Meta |
+| **Java Programming** | IBM |
+| **Power BI Data Analyst Professional Certificate** | Microsoft |
+| **Data Analytics Certificate** | Google |
+| **Data Visualization Job Simulation** | Tata (Forage) |
+| **Data Analytics Job Simulation** | Deloitte (Forage) |
 
 </details>
 
----
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
 
-## 🔗 Connect With Me
+## 📊 GitHub Stats
+
+<div align="center">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anuragsrivastava2851&theme=github_dark"/>
+
+<table>
+<tr>
+<td width="50%">
+<img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api?username=anuragsrivastava2851&show_icons=true&theme=tokyonight&hide_border=true" />
+</td>
+<td width="50%">
+<img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=anuragsrivastava2851&layout=compact&theme=tokyonight&hide_border=true" />
+</td>
+</tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=anuragsrivastava2851&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragsrivastava2851&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=6366f1&point=8b5cf6&area=true&hide_border=true" alt="Contribution Graph" />
+</div>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
+
+## 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=anuragsrivastava2851&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=7" />
+</div>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
+
+## 🔗 Connect with Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_GITHUB)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FF7A59?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anuragsrivastava2851)
+[![Email](https://img.shields.io/badge/Email-anuragsrivastava2851@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragsrivastava2851@gmail.com)
 
-<br/><br/>
+</div>
 
-*"Build. Ship. Iterate."*
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:38BDF8&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn" width="100%"/>
+### "Code. Create. Conquer. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%99%8F&fontSize=25&fontColor=fff&animation=twinkling"/>
 
 </div>
