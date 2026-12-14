@@ -1,128 +1,212 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:123B66,100:176B87&height=190&section=header&text=ANURAG%20SRIVASTAVA&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON%20DEVELOPER&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=34&duration=2500&pause=800&color=1E3A8A&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=50&lines=Anurag+Srivastava" alt="Typing SVG" />
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=2500&pause=600&color=64748B&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=40&lines=Machine+Learning+Engineer;AI+%2F+LLM+Engineering;Full-Stack+Developer" alt="Typing SVG" />
+<a href="https://github.com/anuragsrivastava2851">
+<img src="https://komarev.com/ghpvc/?username=anuragsrivastava2851&label=PROFILE%20VIEWS&color=176B87&style=flat-square" alt="Profile Views"/>
+</a>
+<img src="https://img.shields.io/badge/Open%20to-Opportunities-176B87?style=flat-square" alt="Open to Opportunities"/>
 
-<img src="https://komarev.com/ghpvc/?username=anuragsrivastava2851&label=Profile%20Views&color=1e3a8a&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-1e3a8a?style=flat-square" alt="Status" />
-<img src="https://img.shields.io/badge/Email-anuragsrivastava2851%40gmail.com-1e3a8a?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+<br><br>
+
+<a href="https://www.linkedin.com/in/anurag-srivastava-296a13352/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:anuragsrivastava2851@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-176B87?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/anuragsrivastava2851">
+<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 </div>
 
-<br>
+---
 
-## About
+## About Me
 
-B.Tech Computer Science (Data Science) student with practical experience in Python development, Machine Learning, and Generative AI. Contributed to LLM post-training workflows — model alignment and response evaluation — during an internship at Ethara AI. Focused on building AI-powered tools, NLP systems, and predictive models, with a full-stack engineering background to ship them end to end.
+I am a **B.Tech Computer Science (Data Science) student at ITM Gwalior**, interested in building practical AI-powered applications and intelligent software solutions.
 
-- **Education:** B.Tech, Computer Science (Data Science), ITM Gwalior (M.P.) — 2023 to Present
-- **Focus areas:** Machine Learning, NLP, LLM alignment & evaluation, full-stack application development
-- **Currently:** Open to Machine Learning / AI Engineering roles and internships
+My experience includes Python development, Machine Learning, Natural Language Processing, Generative AI, and LLM evaluation. I have also contributed to AI engineering and LLM post-training workflows through internship experiences.
 
-<br>
+I enjoy working across the development lifecycle—from data processing and model development to backend integration and application deployment.
 
-## Experience
+- **Education:** B.Tech in Computer Science (Data Science), ITM Gwalior
+- **Interests:** Artificial Intelligence, Machine Learning, Generative AI, NLP
+- **Core Language:** Python
+- **Current Focus:** Building practical AI applications and improving software engineering skills
+- **Career Interests:** AI Engineering, Machine Learning Engineering, and Software Development
 
-**LLM Post-Training Intern** — Ethara AI · *May 2026 – Jul 2026, Remote*
-Contributed to post-training workflows for large language models, focused on improving model alignment, response quality, and reliability. Worked on prompt evaluation, response annotation, and data curation, with hands-on exposure to RLHF concepts and LLM alignment strategies.
+---
 
-**Python Full Stack Developer Virtual Intern** — EduSkills · *2024, Remote*
-Worked on Python development tasks including coding, debugging, and feature enhancement. Developed automation scripts and reusable modules, applying clean coding practices and Git version control.
+## Professional Experience
 
-<br>
+### AI Engineer Intern — Infosys Springboard
 
-## Projects
+Contributing to AI engineering learning and practical development through the Infosys Springboard internship program.
 
-**SmartShelf — AI-Powered Student Productivity Platform**
+### LLM Post-Training Intern — Ethara AI
+*Remote | 2026*
+
+- Contributed to LLM post-training workflows focused on model alignment, response quality, and reliability.
+- Worked on prompt evaluation, response annotation, and data curation.
+- Gained practical exposure to Supervised Fine-Tuning (SFT), RLHF concepts, and LLM evaluation strategies.
+
+### Python Full Stack Developer Virtual Intern — EduSkills
+*2024*
+
+- Worked on Python development, debugging, and application development tasks.
+- Applied programming fundamentals and Git version control.
+
+---
+
+## Featured Projects
+
+### 1. CareerCompass AI
+**AI-Powered Career Guidance and Skill Gap Analysis**
+
+`Python` `Multi-Agent AI` `RAG` `ChromaDB` `Gemini Embeddings`
+
+An AI-powered career guidance platform that analyzes job descriptions and resumes to identify skill gaps, recommend projects, and generate personalized weekly learning roadmaps.
+
+**My Contributions:**
+- Developed backend components for the multi-agent AI workflow.
+- Worked on the RAG pipeline using ChromaDB and Gemini embeddings.
+- Implemented semantic search to retrieve relevant evidence from resumes.
+- Focused on making job-match recommendations evidence-based.
+
+### 2. SmartShelf
+**AI-Powered Student Productivity Platform**
+
 `React` `Flask` `PostgreSQL` `LLM APIs`
-Full-stack app for managing notes, links, PDFs, and assignments with JWT-based auth and RESTful APIs. Relational schema built with SQLAlchemy ORM enforcing user-scoped access. Integrated AI-powered note summarization and quiz generation via LLM APIs, plus a Recharts analytics dashboard.
 
-**Customer Churn Prediction System**
-`Python` `Scikit-learn` `Pandas`
-ML model predicting customer churn from historical usage and behavioral data. Feature engineering and exploratory analysis with Pandas/NumPy to surface key churn indicators. Logistic Regression and Random Forest models trained and tuned for precision and recall.
+A full-stack student productivity platform for organizing notes, documents, links, and assignments.
 
-**SMS & Email Spam Classification System**
-`NLP` `NLTK` `Scikit-learn`
-Spam classifier reaching 96.9% accuracy and 87.2% F1-score. Text preprocessing with regex cleaning, stopword removal, and stemming, TF-IDF vectorization, and a Multinomial Naive Bayes model deployed via Joblib.
+- Implemented backend functionality using Flask and REST APIs.
+- Used PostgreSQL and SQLAlchemy for relational data management.
+- Integrated AI-powered note summarization and quiz generation.
+- Implemented JWT-based authentication and user-scoped access.
 
-<br>
+### 3. SMS & Email Spam Classification
+**Machine Learning and NLP Application**
 
-## Tech Stack
+`Python` `Scikit-learn` `NLTK` `Streamlit`
+
+A machine learning application that classifies SMS messages and emails as spam or legitimate messages.
+
+- Achieved 96.9% accuracy and 87.2% F1-score on the evaluated dataset.
+- Applied text preprocessing, stopword removal, and stemming.
+- Implemented TF-IDF vectorization and Multinomial Naive Bayes.
+- Deployed the application using Streamlit.
+
+**Live Demo:** [Try SpamShield](https://sms-email-spam-classification-system-enjf8hsyksuvzeuz3fuqmr.streamlit.app/)
+
+### 4. Legal Documents AI Assistant
+**AI-Powered Legal Document Analysis**
+
+`Python` `Generative AI` `NLP` `Gemini` `React`
+
+An AI-powered application designed to simplify legal documents through:
+
+- Legal clause explanations and risk identification.
+- Document comparison and key obligation extraction.
+- Interactive question answering.
+- Multilingual document understanding.
+
+### 5. Swasth Setu
+**AI-Powered Public Healthcare Assistance**
+
+`Python` `Gemini API` `NLP` `WhatsApp` `SMS`
+
+An AI-based healthcare assistance solution designed to improve access to public health information for rural and underserved communities.
+
+- Designed for multilingual healthcare interactions.
+- Focused on accessibility in low-connectivity environments.
+- Explored integration with SMS, WhatsApp, and IVR-based communication.
+
+### 6. Customer Churn Prediction
+**Machine Learning Classification System**
+
+`Python` `Pandas` `NumPy` `Scikit-learn`
+
+A predictive analytics project that identifies customers who may discontinue a service.
+
+- Performed exploratory data analysis and feature engineering.
+- Developed classification models using Logistic Regression and Random Forest.
+- Evaluated model performance using precision and recall.
+
+---
+
+## Technical Skills
 
 <div align="center">
 
-**Languages & ML**
-<br>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html" alt="Languages" />
-<br><br>
-<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn,tensorflow" alt="ML" />
+### Programming
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" />
 
-<br><br>
+### Machine Learning & Data Science
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch" />
 
-**Backend & Databases**
-<br>
-<img src="https://skillicons.dev/icons?i=flask,django,mysql,mongodb,postgresql" alt="Backend & DB" />
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=flask,postgres,mysql,mongodb" />
 
-<br><br>
-
-**Tools**
-<br>
-<img src="https://skillicons.dev/icons?i=git,github,postman,powerbi,vscode" alt="Tools" />
+### Developer Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
 </div>
 
-<br>
+**Additional Technologies:** NumPy, Pandas, Matplotlib, Seaborn, NLTK, Streamlit, SQLAlchemy, ChromaDB, Power BI, Excel, Jupyter Notebook, Anaconda.
 
-## GitHub Activity
+**Core Concepts:** Machine Learning, Deep Learning, NLP, Generative AI, LLMs, RAG, Prompt Engineering, OOP, Data Analytics, and DBMS.
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<br><br>
-
-<img height="165em" src="https://github-readme-stats-salesp07.vercel.app/api?username=anuragsrivastava2851&show_icons=true&theme=default&hide_border=true&bg_color=0d1117&title_color=1e3a8a&icon_color=1e3a8a&text_color=c9d1d9" />
-<img height="165em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=anuragsrivastava2851&layout=compact&hide_border=true&bg_color=0d1117&title_color=1e3a8a&text_color=c9d1d9" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=anuragsrivastava2851&hide_border=true&background=0d1117&ring=1e3a8a&fire=1e3a8a&currStreakLabel=1e3a8a" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragsrivastava2851&theme=minimal&bg_color=0d1117&color=1e3a8a&line=1e3a8a&point=64748b&area=true&hide_border=true" alt="Contribution Graph" />
-
-</div>
-
-<br>
+---
 
 ## Certifications
 
 | Certification | Issuer |
 |---|---|
+| OCI AI Foundations Associate | Oracle |
 | Programming in Python | Meta |
 | Java Programming | IBM |
 | Power BI Data Analyst Professional Certificate | Microsoft |
-| Data Analytics Certificate | Google |
-| Data Visualization Job Simulation | Tata (Forage) |
-| Data Analytics Job Simulation | Deloitte (Forage) |
+| Google Data Analytics Certificate | Google |
+| Data Visualization Job Simulation | Tata – Forage |
+| Data Analytics Job Simulation | Deloitte – Forage |
 
-<br>
+---
 
-## Connect
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/anuragsrivastava2851"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="mailto:anuragsrivastava2851@gmail.com"><img src="https://img.shields.io/badge/Email-1e3a8a?style=flat-square&logo=gmail&logoColor=white" /></a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragsrivastava2851&bg_color=0B1F3A&color=FFFFFF&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=120&section=footer&animation=fadeIn"/>
+---
+
+## Let's Connect
+
+I am open to connecting with professionals, developers, and teams working on Artificial Intelligence, Machine Learning, and software engineering.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/anurag-srivastava-296a13352/">
+<img src="https://img.shields.io/badge/LinkedIn-Anurag%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:anuragsrivastava2851@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-176B87?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/anuragsrivastava2851">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+*Building, learning, and contributing to technology that makes a difference.*
+
+</div>
